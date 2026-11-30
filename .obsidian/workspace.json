@@ -46,10 +46,10 @@
             "state": {
               "type": "vscode-editor",
               "state": {
-                "file": "dsa/week01/birthday_match.py.py"
+                "file": "dsa/week01/birthday_match.py"
               },
               "icon": "lucide-file",
-              "title": "birthday_match.py"
+              "title": "birthday_match"
             }
           }
         ]
@@ -114,8 +114,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 208.1666717529297
   },
   "right": {
     "id": "05a87c1b9cd7ed15",
@@ -222,10 +221,10 @@
       "vscode-editor:Create Code File": false
     }
   },
-  "active": "afb8ee77c6bada32",
+  "active": "e4f8c7c6c345714d",
   "lastOpenFiles": [
     "dsa/week01/Untitled.md",
-    "dsa/week01/birthday_match.py.py",
+    "dsa/week01/birthday_match.py",
     "dsa/week01/Lecture 1 - Algorithms and Computation.md",
     "dsa/week01/MIT6_006S20_r01.pdf",
     "dsa/week01/MIT6_006S20_lec1.pdf",
