@@ -4,21 +4,52 @@
     "type": "split",
     "children": [
       {
-        "id": "ddde91f011fa410e",
+        "id": "59fcf0e8ee1cb2ab",
         "type": "tabs",
+        "dimension": 52.18446601941748,
         "children": [
           {
             "id": "4bf4ff182771b9dc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "notes/Shell.md",
-                "mode": "source",
-                "source": false
+                "file": "dsa/week01/MIT6_006S20_lec1.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "MIT6_006S20_lec1"
+            }
+          },
+          {
+            "id": "e31cb77ca2eb473b",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "dsa/week01/MIT6_006S20_r01.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "MIT6_006S20_r01"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "ddde91f011fa410e",
+        "type": "tabs",
+        "dimension": 47.81553398058252,
+        "children": [
+          {
+            "id": "afb8ee77c6bada32",
+            "type": "leaf",
+            "state": {
+              "type": "vscode-editor",
+              "state": {
+                "file": "dsa/week01/birthday_match.py.py"
               },
               "icon": "lucide-file",
-              "title": "Shell"
+              "title": "birthday_match.py"
             }
           }
         ]
@@ -83,7 +114,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "05a87c1b9cd7ed15",
@@ -186,18 +218,22 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "vscode-editor:Create Code File": false
     }
   },
-  "active": "4bf4ff182771b9dc",
+  "active": "afb8ee77c6bada32",
   "lastOpenFiles": [
-    "Pasted image 20261129135516.png",
+    "dsa/week01/Untitled.md",
+    "dsa/week01/birthday_match.py.py",
+    "dsa/week01/Lecture 1 - Algorithms and Computation.md",
+    "dsa/week01/MIT6_006S20_r01.pdf",
+    "dsa/week01/MIT6_006S20_lec1.pdf",
     "notes/Shell.md",
+    "Pasted image 20261129135516.png",
     "Pasted image 20261129134004.png",
     "Pasted image 20261129133847.png",
-    "dsa/week01/MIT6_006S20_lec1.pdf",
     "dsa/week01/Unconfirmed 644519.crdownload",
-    "dsa/week01/MIT6_006S20_r01.pdf",
     "dsa/week01/Unconfirmed 266763.crdownload",
     "Shell.md"
   ]
