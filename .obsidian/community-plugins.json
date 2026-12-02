@@ -1,4 +1,10 @@
 [
   "obsidian-git",
-  "vscode-editor"
+  "vscode-editor",
+  "obsidian-emoji-toolbar",
+  "colored-text",
+  "iconic",
+  "obsidian-latex-suite",
+  "rich-table",
+  "table-editor-obsidian"
 ]

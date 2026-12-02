@@ -1,3 +1,5 @@
 {
-  "showRibbon": true
+  "showRibbon": true,
+  "accentColor": "#935ce6",
+  "cssTheme": "Atom"
 }
