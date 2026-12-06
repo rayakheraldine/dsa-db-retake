@@ -32,8 +32,26 @@ class DynamicArray:
             self._n -= 1
             if self._n <= self._cap // 4 and self._cap > 1:
                     self._resize(self._cap // 2)
-    def insert_at(self, i, x): ...  # shift right, O(n)
-    def delete_at(self, i): ...     # shift left, O(n)
+    
+    def insert_at(self, i, x):  # shift right, O(n)
+        if self._n == self._cap:
+                self._resize(2 * self._cap)
+        for j in range(self._n, i, -1):
+            self._data[j] = self._data[j - 1]
+        self._data[i] = x
+        self._n += 1
+    
+    def delete_at(self, i):      # shift left, O(n)
+        if i < 0 or i >= self._n:
+            raise IndexError("index out of range")
+        for j in range(i, self._n - 1):
+            self._data[j] = self._data[j + 1]
+        self._data[self._n - 1] = None
+        self._n -= 1
+        if self._n <= self._cap // 4 and self._cap > 1:
+            self._resize(self._cap // 2)
+    
+        
     def _resize(self, new_cap):  # copy n items into a new list
         n = [None]*new_cap
         for i in range(self._n):
