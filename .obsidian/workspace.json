@@ -11,14 +11,12 @@
             "id": "082c2e5d9ad33b86",
             "type": "leaf",
             "state": {
-              "type": "webviewer",
+              "type": "pdf",
               "state": {
-                "url": "https://cs50.harvard.edu/sql/notes/0/",
-                "title": "Lecture 0 - CS50's Introduction to Databases with SQL",
-                "mode": "blank"
+                "file": "dsa/week01/lecture 2/MIT6_006S20_lec2.pdf"
               },
-              "icon": "globe-2",
-              "title": "Lecture 0 - CS50's Introduction to Databases with SQL"
+              "icon": "lucide-file-text",
+              "title": "MIT6_006S20_lec2"
             }
           }
         ]
@@ -83,8 +81,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "05a87c1b9cd7ed15",
@@ -177,8 +174,8 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
             }
           }
         ],
@@ -200,21 +197,21 @@
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
       "vscode-editor:Create Code File": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
       "iconic:Open rulebook": false,
-      "rich-table:Insert rich-table block": false
+      "rich-table:Insert rich-table block": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
   "active": "082c2e5d9ad33b86",
   "lastOpenFiles": [
-    "databases/Lecture 0 - Querying.md",
-    "notes/Version Control and Git.md",
     "dsa/week01/lecture 2/MIT6_006S20_r02.pdf",
     "dsa/week01/lecture 2/MIT6_006s20_prob2sol.pdf",
     "dsa/week01/lecture 2/MIT6_006S20_prob2.pdf",
+    "dsa/week01/lecture 2/MIT6_006S20_lec2 - notes.md",
+    "databases/Lecture 0 - Querying.md",
+    "notes/Version Control and Git.md",
     "dsa/week01/lecture 3/MIT6_006S20_lec3.pdf",
     "dsa/week01/lecture 3/MIT6_006S20_lec3 - notes.md",
-    "dsa/week01/lecture 2/MIT6_006S20_lec2 - notes.md",
     "dsa/week01/lecture 3/MIT6_006s20_prob3sol.pdf",
     "dsa/week01/lecture 3/Unconfirmed 486617.crdownload",
     "dsa/week01/lecture 3/MIT6_006S20_prob3.pdf",
