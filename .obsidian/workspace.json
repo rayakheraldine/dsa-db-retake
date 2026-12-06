@@ -13,10 +13,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "dsa/week01/lecture 2/MIT6_006S20_lec2.pdf"
+                "file": "dsa/week01/lecture 2/MIT6_006S20_r02.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "MIT6_006S20_lec2"
+              "title": "MIT6_006S20_r02"
             }
           }
         ]
@@ -204,10 +204,11 @@
   },
   "active": "082c2e5d9ad33b86",
   "lastOpenFiles": [
-    "dsa/week01/lecture 2/MIT6_006S20_r02.pdf",
     "dsa/week01/lecture 2/MIT6_006s20_prob2sol.pdf",
     "dsa/week01/lecture 2/MIT6_006S20_prob2.pdf",
     "dsa/week01/lecture 2/MIT6_006S20_lec2 - notes.md",
+    "dsa/week01/lecture 2/MIT6_006S20_lec2.pdf",
+    "dsa/week01/lecture 2/MIT6_006S20_r02.pdf",
     "databases/Lecture 0 - Querying.md",
     "notes/Version Control and Git.md",
     "dsa/week01/lecture 3/MIT6_006S20_lec3.pdf",
@@ -217,7 +218,6 @@
     "dsa/week01/lecture 3/MIT6_006S20_prob3.pdf",
     "dsa/week01/lecture 3/Unconfirmed 13487.crdownload",
     "dsa/week01/lecture 3/MIT6_006S20_r03.pdf",
-    "dsa/week01/lecture 3/Unconfirmed 4589.crdownload",
     "README.md",
     "Untitled.canvas",
     "Untitled 1.canvas",

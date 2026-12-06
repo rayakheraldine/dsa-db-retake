@@ -19,9 +19,18 @@ class DynamicArray:
         else:
             self._data[i] = x
 
-    def append(self, x): ...
-        #    if full: _resize(2 * cap)
+    def append(self, x):
+        if self._n == self._cap:
+            self._resize(2 * self._cap)
+        self._data[self._n] = x
+        self._n += 1
+    
     def pop(self): ...         # if n <= cap // 4: _resize(cap // 2)
     def insert_at(self, i, x): ...  # shift right, O(n)
     def delete_at(self, i): ...     # shift left, O(n)
-    def _resize(self, new_cap): ...  # copy n items into a new list
+    def _resize(self, new_cap):  # copy n items into a new list
+        n = [None]*new_cap
+        for i in range(self._n):
+            n[i] = self._data[i]
+        self._data = n
+        self._cap = new_cap
