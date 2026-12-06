@@ -24,3 +24,12 @@ def test_set_and_get():
     assert a.get(2) == 99
     with pytest.raises(IndexError):
         a.set(5, 100)
+
+def test_pop_and_shrink():
+    a = DynamicArray()
+    for x in range(1, 9):
+        a.append(x)
+    for _ in range(6):
+        a.pop()
+    assert len(a) == 2
+    assert a._cap == 4

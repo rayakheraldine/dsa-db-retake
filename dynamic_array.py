@@ -11,7 +11,6 @@ class DynamicArray:
             raise IndexError("index out of range")# IndexError if i is out of range
         else:
             return self._data[i]
-
     
     def set(self, i, x):
         if i < 0 or i >= self._n:
@@ -25,7 +24,14 @@ class DynamicArray:
         self._data[self._n] = x
         self._n += 1
     
-    def pop(self): ...         # if n <= cap // 4: _resize(cap // 2)
+    def pop(self):         # if n <= cap // 4: _resize(cap // 2)
+        if self._n == 0:
+            raise IndexError("pop from empty array")
+        else:
+            self._data[self._n - 1] = None
+            self._n -= 1
+            if self._n <= self._cap // 4 and self._cap > 1:
+                    self._resize(self._cap // 2)
     def insert_at(self, i, x): ...  # shift right, O(n)
     def delete_at(self, i): ...     # shift left, O(n)
     def _resize(self, new_cap):  # copy n items into a new list
