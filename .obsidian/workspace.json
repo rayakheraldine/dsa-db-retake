@@ -204,6 +204,9 @@
   },
   "active": "082c2e5d9ad33b86",
   "lastOpenFiles": [
+    "tests/test_dynamic_array.py",
+    "dynamic_array.py",
+    "conftest.py",
     "dsa/week01/lecture 2/MIT6_006s20_prob2sol.pdf",
     "dsa/week01/lecture 2/MIT6_006S20_prob2.pdf",
     "dsa/week01/lecture 2/MIT6_006S20_lec2 - notes.md",
@@ -216,8 +219,6 @@
     "dsa/week01/lecture 3/MIT6_006s20_prob3sol.pdf",
     "dsa/week01/lecture 3/Unconfirmed 486617.crdownload",
     "dsa/week01/lecture 3/MIT6_006S20_prob3.pdf",
-    "dsa/week01/lecture 3/Unconfirmed 13487.crdownload",
-    "dsa/week01/lecture 3/MIT6_006S20_r03.pdf",
     "README.md",
     "Untitled.canvas",
     "Untitled 1.canvas",
