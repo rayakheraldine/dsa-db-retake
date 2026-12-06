@@ -15,3 +15,12 @@ def test_append_and_grow():
     for i in range(5):
         assert a.get(i) == i + 1
     assert a._cap == 8
+
+def test_set_and_get():
+    a = DynamicArray()
+    for x in range(5):
+        a.append(x)
+    a.set(2, 99)
+    assert a.get(2) == 99
+    with pytest.raises(IndexError):
+        a.set(5, 100)
