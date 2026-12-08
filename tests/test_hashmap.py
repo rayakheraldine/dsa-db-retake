@@ -68,7 +68,6 @@ def test_collisions():
     for i, k in enumerate(keys):
         assert m.get(Bad(i)) == i     # a new object with the same id must match
     m.delete(Bad(5))
-    # your turn: assert Bad(5) is gone and the other 19 are still there
     with pytest.raises(KeyError):
         m.get(Bad(5))
     for i in range(20):
