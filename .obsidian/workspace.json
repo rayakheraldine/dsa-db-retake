@@ -4,22 +4,55 @@
     "type": "split",
     "children": [
       {
-        "id": "51ce59723cf536d3",
+        "id": "2f69f2babe536efd",
         "type": "tabs",
         "children": [
           {
-            "id": "082c2e5d9ad33b86",
+            "id": "f5c9ec0f0834aba2",
+            "type": "leaf",
+            "state": {
+              "type": "webviewer",
+              "state": {
+                "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-4-hashing/",
+                "title": "Lecture 4: Hashing | Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare",
+                "mode": "webview"
+              },
+              "icon": "globe-2",
+              "title": "Lecture 4: Hashing | Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare"
+            }
+          }
+        ]
+      },
+      {
+        "id": "66ec948d97b380cf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a591cde0d047f502",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "dsa/week01/lecture 2/MIT6_006S20_lec2.pdf"
+                "file": "dsa/lecture 4/MIT6_006S20_lec4.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "MIT6_006S20_lec2"
+              "title": "MIT6_006S20_lec4"
+            }
+          },
+          {
+            "id": "17705b39b5f79701",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "dsa/lecture 4/MIT6_006S20_r04.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "MIT6_006S20_r04"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -81,7 +114,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "05a87c1b9cd7ed15",
@@ -202,19 +236,22 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "082c2e5d9ad33b86",
+  "active": "17705b39b5f79701",
   "lastOpenFiles": [
-    "algorithms/__pycache__/dynamic_array.cpython-313.pyc",
-    "algorithms/__pycache__",
-    "tests/__pycache__/test_dynamic_array.cpython-313-pytest-9.2.0.pyc",
-    "__pycache__/conftest.cpython-313-pytest-9.2.0.pyc",
-    "algorithms/dynamic_array.py",
-    "algorithms",
-    "New folder",
+    "dsa/lecture 4/MIT6_006S20_lec4.pdf",
+    "dsa/week01/lecture 2/MIT6_006S20_lec2.pdf",
+    "dsa/lecture 4/MIT6_006S20_prob4sol.pdf",
+    "dsa/lecture 4/Unconfirmed 222090.crdownload",
+    "dsa/lecture 4/MIT6_006S20_prob4.pdf",
+    "dsa/lecture 4/Unconfirmed 910597.crdownload",
+    "dsa/lecture 4/MIT6_006S20_r04.pdf",
+    "dsa/lecture 4/Unconfirmed 992285.crdownload",
+    "dsa/lecture 4/Unconfirmed 254769.crdownload",
+    "dsa/lecture 4",
     "dsa/New folder",
-    "dynamic_array.py",
-    "dsa/algorithms/dynamic_array.py",
-    "dsa/algorithms",
+    "dsa/lecture 3/MIT6_006S20_lec3 - notes.md",
+    "dsa/lecture 2/MIT6_006S20_lec2 - notes.md",
+    "dsa/lecture 1/Lecture 1 - Algorithms and Computation.md",
     "dsa/week01/lecture 2/MIT6_006S20_lec2 - notes.md",
     "databases/Lecture 0 - Querying.md",
     "notes/Version Control and Git.md",
