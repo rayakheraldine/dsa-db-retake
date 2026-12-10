@@ -4,55 +4,82 @@
     "type": "split",
     "children": [
       {
-        "id": "2f69f2babe536efd",
+        "id": "5e0bba02f88fe7bc",
         "type": "tabs",
+        "dimension": 47.653721682847895,
         "children": [
           {
-            "id": "f5c9ec0f0834aba2",
+            "id": "d77556315fa9ec8e",
             "type": "leaf",
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/lecture-4-hashing/",
-                "title": "Lecture 4: Hashing | Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare",
+                "url": "https://www.datacamp.com/tutorial/normalization-in-sql",
+                "title": "Normalization in SQL (1NF - 5NF): A Beginner’s Guide | DataCamp",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Lecture 4: Hashing | Introduction to Algorithms | Electrical Engineering and Computer Science | MIT OpenCourseWare"
+              "title": "Normalization in SQL (1NF - 5NF): A Beginner’s Guide | DataCamp"
+            }
+          },
+          {
+            "id": "987a87837aead4d9",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "databases/Design Theory/Lecture 6+7 094241.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Lecture 6+7 094241"
+            }
+          },
+          {
+            "id": "eaa5c03c48a7a440",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "databases/Design Theory/Lecture 8+9+10 - Design Theory I cont And II_240505_091926.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Lecture 8+9+10 - Design Theory I cont And II_240505_091926"
+            }
+          },
+          {
+            "id": "77817b506e675894",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "databases/Design Theory/Lecture 6+7 - Design Theory Part I_240505_092015.pdf"
+              },
+              "icon": "lucide-file-text",
+              "title": "Lecture 6+7 - Design Theory Part I_240505_092015"
             }
           }
         ]
       },
       {
-        "id": "66ec948d97b380cf",
+        "id": "e431dec0404f5708",
         "type": "tabs",
+        "dimension": 52.346278317152105,
         "children": [
           {
-            "id": "a591cde0d047f502",
+            "id": "a3c6fca1bdf3b907",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "dsa/lecture 4/MIT6_006S20_lec4.pdf"
+                "file": "databases/Design Theory/Normalization & Denormalization.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "MIT6_006S20_lec4"
-            }
-          },
-          {
-            "id": "17705b39b5f79701",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "dsa/lecture 4/MIT6_006S20_r04.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "MIT6_006S20_r04"
+              "icon": "lucide-file",
+              "title": "Normalization & Denormalization"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -236,24 +263,26 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "17705b39b5f79701",
+  "active": "d77556315fa9ec8e",
   "lastOpenFiles": [
+    "databases/Design Theory/Lecture 6+7 094241.pdf",
+    "databases/Design Theory/Normalization & Denormalization.md",
+    "databases/Design Theory/Lecture 8+9+10 - Design Theory I cont And II_240505_091926.pdf",
+    "databases/Design Theory/Lecture 6+7 - Design Theory Part I_240505_092015.pdf",
+    "databases/Normalization & Denormalization.md",
+    "databases/Design Theory",
+    "databases/Design/Lecture 6+7 094241.pdf",
+    "databases/Design/Normalization & Denormalization.md",
+    "databases/Design",
+    "databases/New folder",
+    "databases/Lecture 0 - Querying.md",
     "dsa/lecture 4/MIT6_006S20_lec4.pdf",
-    "dsa/week01/lecture 2/MIT6_006S20_lec2.pdf",
-    "dsa/lecture 4/MIT6_006S20_prob4sol.pdf",
-    "dsa/lecture 4/Unconfirmed 222090.crdownload",
-    "dsa/lecture 4/MIT6_006S20_prob4.pdf",
-    "dsa/lecture 4/Unconfirmed 910597.crdownload",
     "dsa/lecture 4/MIT6_006S20_r04.pdf",
-    "dsa/lecture 4/Unconfirmed 992285.crdownload",
-    "dsa/lecture 4/Unconfirmed 254769.crdownload",
-    "dsa/lecture 4",
-    "dsa/New folder",
+    "dsa/week01/lecture 2/MIT6_006S20_lec2.pdf",
     "dsa/lecture 3/MIT6_006S20_lec3 - notes.md",
     "dsa/lecture 2/MIT6_006S20_lec2 - notes.md",
     "dsa/lecture 1/Lecture 1 - Algorithms and Computation.md",
     "dsa/week01/lecture 2/MIT6_006S20_lec2 - notes.md",
-    "databases/Lecture 0 - Querying.md",
     "notes/Version Control and Git.md",
     "dsa/week01/lecture 3/MIT6_006S20_lec3 - notes.md",
     "README.md",
