@@ -93,6 +93,17 @@ class LinkedList:
 
     def delete_last(self):
         return self.delete_at(self.size-1)
-    
+
+    #LeetCode: 206. Reverse Linked List
+    def reverse(self):
+        prev_node = None
+        current_node = self.head
+        self.tail = self.head
+        while current_node:
+            next_node = current_node.next
+            current_node.next = prev_node
+            prev_node = current_node
+            current_node = next_node
+        self.head = prev_node
 
 

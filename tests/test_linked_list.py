@@ -94,3 +94,11 @@ def test_delete_last_empty():
     ll = LinkedList()
     with pytest.raises(IndexError):
         ll.delete_last()
+
+def test_reverse():
+    ll = LinkedList()
+    for x in 'abc': ll.insert_last(x)
+    ll.reverse()
+    assert list(ll) == ['c', 'b', 'a']
+    ll.reverse()
+    assert list(ll) == ['a', 'b', 'c']
